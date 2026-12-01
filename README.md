@@ -49,6 +49,10 @@ Interact with the X (Twitter) API v2 using curl commands. Look up user profiles,
 
 Search and read your public Granola meeting notes using curl commands. List recent meetings, fetch note summaries, transcripts, attendees, and folders. Requires the `GRANOLA_API_KEY` environment variable set to a [Granola public-notes API key](https://docs.granola.ai/introduction).
 
+### 💬 Slack
+
+Read and act in your Slack workspace through the Slack Web API using curl commands. Find channels, read messages and threads, look up users, and post when asked. Requires the `SLACK_BOT_TOKEN` environment variable set to a Slack app's bot token.
+
 ## Quick Start
 
 Run Claude and add the marketplace:
@@ -69,6 +73,7 @@ Then install the plugins you want:
 /plugin install superconductor-knowledge
 /plugin install x-api
 /plugin install granola
+/plugin install slack
 ```
 
 **YOU MUST RELOAD CLAUDE CODE TO LOAD THE PLUGINS.**

@@ -1,0 +1,12 @@
+{
+  "name": "slack",
+  "version": "1.0.0",
+  "description": "Read and act in Slack through the Slack Web API using curl commands and the Superconductor Slack app's bot token. Find channels, read messages and threads, look up users, and post when asked.",
+  "author": {
+    "name": "Superconductor Team",
+    "email": "team@superconductor.com"
+  },
+  "homepage": "https://www.superconductor.com",
+  "repository": "https://github.com/superconductor/superconductor-plugin-marketplace",
+  "keywords": ["slack", "messages", "channels", "threads", "api", "curl"]
+}

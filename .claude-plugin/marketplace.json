@@ -53,6 +53,11 @@
       "name": "notion",
       "description": "Search, read, and create pages in your Notion workspace using curl commands. Find pages and databases, read page content, create new pages, and append content — all using Bearer Token authentication.",
       "source": "./plugins/notion"
+    },
+    {
+      "name": "slack",
+      "description": "Read and act in your Slack workspace through the Slack Web API using curl commands and the Superconductor Slack app's bot token. Find channels, read messages and threads, look up users, and post when asked.",
+      "source": "./plugins/slack"
     }
   ]
 }
