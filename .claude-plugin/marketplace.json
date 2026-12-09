@@ -56,7 +56,7 @@
     },
     {
       "name": "slack",
-      "description": "Read and act in your Slack workspace through the Slack Web API using curl commands and the Superconductor Slack app's bot token. Find channels, read messages and threads, look up users, and post when asked.",
+      "description": "Read and act in your Slack workspace with curl commands through Superconductor's proxy for the Slack Web API, as the Superconductor Slack app. Find channels, read messages and threads, look up users, and post when asked.",
       "source": "./plugins/slack"
     }
   ]

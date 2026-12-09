@@ -51,7 +51,7 @@ Search and read your public Granola meeting notes using curl commands. List rece
 
 ### 💬 Slack
 
-Read and act in your Slack workspace through the Slack Web API using curl commands. Find channels, read messages and threads, look up users, and post when asked. Requires the `SLACK_BOT_TOKEN` environment variable set to a Slack app's bot token.
+Read and act in your Slack workspace with curl commands through Superconductor's proxy for the Slack Web API. Find channels, read messages and threads, look up users, and post when asked. Requires a Superconductor agent in a workspace with the "Slack Access for Agents" beta feature turned on.
 
 ## Quick Start
 
