@@ -9,9 +9,11 @@ description: Learn how Superconductor works by reading the Superconductor docs f
 
 Use this skill whenever the user asks about how Superconductor works, how a Superconductor feature behaves, or for architecture and product context about the Superconductor app.
 
+When the user needs to open a page in their own account, workspace, or project, use the `superconductor-page-links` skill if available. It supplies the direct app link.
+
 ## Required workflow
 
-Before answering any substantive question about Superconductor, read the relevant pages of the Superconductor docs. Do not rely only on prior memory for Superconductor-specific behavior.
+For questions about product behavior or how to use a feature, read the relevant pages of the Superconductor docs.
 
 1. Fetch the docs index, which lists every page with a one-line description:
 
