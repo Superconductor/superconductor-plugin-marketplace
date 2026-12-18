@@ -15,7 +15,7 @@ curl -sS -X POST "${SC_APP_URL%/}/api/slack/conversations.history" \
 
 Send params as a JSON body or as a form. Responses are Slack's, except where Superconductor filters them or returns its own errors, so always check `ok` and `error`.
 
-Pass conversation, user and file IDs, not channel names. To find a channel's ID from its name, call `users.conversations` first: Superconductor answers it from its own copy of the channels its Slack app is in, without calling Slack. Call `conversations.list` only when the channel isn't there.
+Pass conversation, user and file IDs, not channel names.
 
 **Only make changes in Slack, like posting a message, joining a channel, or adding a reaction, when the user asks.**
 
